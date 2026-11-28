@@ -139,6 +139,7 @@
     pavucontrol
     tutanota-desktop
     fluffychat
+    firefox
 
     # some more apps
     blender
