@@ -116,6 +116,7 @@
   # You can use https://search.nixos.org/ to find more packages (and options).
   environment.systemPackages = with pkgs; [
     # basic cli utils
+    unzip
     usbutils
     ffmpeg
     yt-dlp
